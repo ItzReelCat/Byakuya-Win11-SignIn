@@ -4,7 +4,7 @@
 >
 > Native UI Composition · C++ / Win32 · Frosted Pastel
 
-![Original design illustration](./preview.svg)
+![Original design illustration](./preview.svg?version=2e154e4)
 
 *設計概念圖 · 目前開發中*
 
